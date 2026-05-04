@@ -1,0 +1,5 @@
+Full name: YOUR NAME HERE
+Email: YOUR EMAIL HERE
+Phone: YOUR PHONE HERE
+GitHub: https://github.com/YOUR-USERNAME
+Most challenging part: Designing the dual-token Monitoring Officer flow while keeping role-based access checks explicit on each protected endpoint.

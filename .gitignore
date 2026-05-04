@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+.env
+pytest-cache-files-*/
+uvicorn.*.log
